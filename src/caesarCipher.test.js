@@ -1,6 +1,6 @@
 import { caesarCipher } from "./caesarCipher.js";
 
-describe.skip("Caesar Cipher", () => {
+describe("caesarCipher", () => {
   test("shift non-wrapping characters", () => {
     expect(caesarCipher("abc", 1)).toBe("bcd");
     expect(caesarCipher("hello", 3)).toBe("khoor");

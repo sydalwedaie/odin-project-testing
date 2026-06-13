@@ -1,6 +1,6 @@
 import { calculator } from "./calculator.js";
 
-describe.skip("Calculator", () => {
+describe("calculator", () => {
   test("add two numbers", () => {
     expect(calculator.add(1, 2)).toBe(3);
     expect(calculator.add(34, 74)).toBe(108);

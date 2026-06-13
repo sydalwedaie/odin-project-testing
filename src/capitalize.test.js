@@ -1,6 +1,6 @@
 import { capitalize } from "./capitalize.js";
 
-describe.skip("Capitalize function", () => {
+describe("capitalize", () => {
   test("Capitalize all lowercase word", () => {
     expect(capitalize("hello")).toBe("Hello");
     expect(capitalize("bye")).toBe("Bye");

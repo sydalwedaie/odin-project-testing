@@ -1,6 +1,6 @@
 import { reverseString } from "./reverseString.js";
 
-describe.skip("Reverse string", () => {
+describe("reverseString", () => {
   test("Reverse words", () => {
     expect(reverseString("hello")).toBe("olleh");
     expect(reverseString("bye")).toBe("eyb");
